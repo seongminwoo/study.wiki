@@ -20,7 +20,7 @@ Flux 객체에 할 수 있는 건 딱 2가지.
 operate to it, subscribe to it
 
 Single Valued Sequences
-Mono, Mono<Void> => RxJava에서는 Single, Completable와 유사.
+Mono, Mono\<Void\> => RxJava에서는 Single, Completable와 유사.
 
 #### Operators
 The logic implemented in the operators is only executed when data starts to flow, and that doesn’t happen until someone subscribes to the Flux (or equivalently to the Publisher).
