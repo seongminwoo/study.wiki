@@ -5,6 +5,7 @@
 * 함수에 부수효과가 없어야 한다. 그렇지 않으면 캐시된 값이 리턴되어도 그 코드를 믿을 수 없기 때문이다.
 
 ### 그루비 예제
+그루비는 Closure 클래스에 메모이제이션을 내장했다.
 ```
 def double = { x -> x * 2}
 def doubleMemoization = double.memoize()
