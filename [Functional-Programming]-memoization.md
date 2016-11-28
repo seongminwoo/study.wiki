@@ -11,8 +11,8 @@ def double = { x -> x * 2}
 def doubleMemoization = double.memoize()
 ```
 
-### 스칼라에서의 구현
-스칼라는 메모이제이션을 직접 구현하지는 않지만 컬렉션의 getOrElseUpdate()메서드를 쓰면 간단하게 가능하다.
+### 스칼라에서의 구현예제
+스칼라는 메모이제이션을 직접 구현하지는 않지만 컬렉션의 getOrElseUpdate()메서드를 쓰면 간단하게 구현 가능하다.
 ```
 def memoize[A, B](f: A => B) = new (A => B) {
   val cache = scala.collection.mutable.Map[A, B]()
@@ -21,8 +21,8 @@ def memoize[A, B](f: A => B) = new (A => B) {
 def nameHash = memoize(hash)
 ```
 
-### java8에서의 구현
-java8 또한 내장된 메모이제이션이 없지만 Function<T, U> 인터페이스와 컬렉션의 computeIfAbsent()메소드를 쓰면 비교적 쉽게 가능하다.
+### java8에서의 구현예제
+java8 또한 내장된 메모이제이션이 없지만 Function<T, U> 인터페이스와 컬렉션의 computeIfAbsent()메소드를 쓰면 비교적 쉽게 구현 가능하다.
 https://dzone.com/articles/java-8-automatic-memoization
 ```
 public class Memoizer<T, U> {
