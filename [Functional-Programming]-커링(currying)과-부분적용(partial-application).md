@@ -1,0 +1,1 @@
+커링(currying)과 부분적용(partial application)
