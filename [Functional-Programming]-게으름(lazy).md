@@ -8,3 +8,10 @@
 #### 그루비를 사용한 회문 찾기
 
 ### 게으른 필드 초기화
+
+
+
+### reference
+http://softwareengineering.stackexchange.com/questions/163985/why-is-the-concept-of-lazy-evaluation-useful
+https://dzone.com/articles/lazy-sequences-implementation
+
