@@ -14,4 +14,4 @@
 ### reference
 http://softwareengineering.stackexchange.com/questions/163985/why-is-the-concept-of-lazy-evaluation-useful
 https://dzone.com/articles/lazy-sequences-implementation
-
+http://stackoverflow.com/questions/21219667/stream-and-lazy-evaluation
