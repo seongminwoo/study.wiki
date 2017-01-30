@@ -27,7 +27,7 @@ def lazyNaturalNumbers = integers(1)
 게으른 콜렉션을 '첫요소'와 '나머지 요소들'로 이루어 졌다고 생각하면 이해하기 수월하다.
 
 ### 게으른 필드 초기화
-스칼라에서는 val을 선언하는 곳 앞에 lazy를 사용하면 필드를 적극적 평가에서 적시 평가로 간단히 바꿀 수 있다.
+스칼라에서는 val을 선언하는 곳 앞에 lazy를 사용하면 필드를 게으른 평가로 간단히 바꿀 수 있다.
 ```
 lazy val x = timeConsumingAndOrSizableComputation()
 ```
