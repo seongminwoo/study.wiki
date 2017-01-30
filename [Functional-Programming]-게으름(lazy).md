@@ -12,13 +12,17 @@ Iterator 인터페이스의 next() 메소드를 구현해서 흉내는 낼 수 �
 혹은 totallylazy 같은 프레임워크를 사용하면 함수형 프로그래밍 구문과 유사하게 작성 가능하다.
 
 ### 자바8 Stream으로 lazy한 무한 자연수 수열 만들기 
+```
 IntStream.iterate(1, i -> i + 1);
+```
 
 ### 그루비로 lazy한 무한 자연수 수열 만들기
+```
 def prepend(val, closure) { new LazyList(val, closure) }
 def integers(n) { prepend(n, { integers(n+1) }) }
 
 def lazyNaturalNumbers = integers(1)
+```
 
 게으른 콜렉션을 '첫요소'와 '나머지 요소들'로 이루어 졌다고 생각하면 이해하기 수월하다.
 
