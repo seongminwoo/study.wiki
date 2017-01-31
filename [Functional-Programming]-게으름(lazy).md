@@ -46,3 +46,4 @@ p는 처음 사용되기 전까지는 Cat의 값이 할당되지 않는다.
 http://softwareengineering.stackexchange.com/questions/163985/why-is-the-concept-of-lazy-evaluation-useful
 https://dzone.com/articles/lazy-sequences-implementation
 http://stackoverflow.com/questions/21219667/stream-and-lazy-evaluation
+https://medium.com/@jooyunghan/%EC%99%9C-%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%9D%B4-%EC%A4%91%EC%9A%94%ED%95%9C%EA%B0%80-john-hughes-1989-f6a1074a055b#.ylatf5nzy
