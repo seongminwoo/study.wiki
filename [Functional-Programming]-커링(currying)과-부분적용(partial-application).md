@@ -14,7 +14,7 @@
 * 함수 팩토리(ex) 덧셈함수에서 증가 함수 이끌어 내기)
 * 템플릿 메서드 패턴
 * 묵시적 값(ex) this를 모든 함수에 기본 제공한다거나)
-* 자신만의 컨트롤 문법 생성 가능
+* 자신만의 제어 구문 생성 가능
 ```scala
 // allow you to create your own “control structures”:
 
@@ -27,3 +27,6 @@ unless(x < 5) {
 
 ### 참조
 책 Functional Thinking(함수형사고) by 닐 포드
+
+### 좋은 글들
+* http://hamait.tistory.com/693
